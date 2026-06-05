@@ -38,4 +38,5 @@ This project focuses on creating a robust Network Intrusion Detection System (NI
 
 ## 👨‍💻 Author
 **Rujaal Nikhil Ghate** 
+
 Aspiring Cybersecurity Analyst & AI/ML Enthusiast
